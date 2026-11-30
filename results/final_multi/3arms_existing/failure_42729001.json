@@ -1,0 +1,4 @@
+{
+  "type": "ValueError",
+  "error": "provide exactly two colors from blue/green/red"
+}

@@ -1,0 +1,4 @@
+{
+  "type": "RuntimeError",
+  "error": "final SORTED verification failed before outfeed: ticket_000000000002"
+}

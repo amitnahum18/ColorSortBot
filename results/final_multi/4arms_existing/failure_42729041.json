@@ -1,0 +1,4 @@
+{
+  "type": "ValueError",
+  "error": "Image width 1920 > framebuffer width 1280. Either reduce the image\nwidth or specify a larger offscreen framebuffer in the model XML using the\nclause:\n<visual>\n  <global offwidth=\"my_width\"/>\n</visual>"
+}

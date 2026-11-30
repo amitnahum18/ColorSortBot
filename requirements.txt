@@ -1,0 +1,13 @@
+# Versions used for the published CPU simulation and rendering pipeline.
+mujoco==3.3.7
+numpy==2.5.5
+scipy==1.18.1
+gymnasium==1.3.0
+stable-baselines3==2.9.2
+torch==2.13.0
+pillow==13.0.0
+imageio==2.38.2
+imageio-ffmpeg==0.8.1
+matplotlib==3.10.9
+opencv-python==4.12.0.88
+psutil==7.0.0

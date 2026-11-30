@@ -1,0 +1,50 @@
+{
+  "name": "High-Load Showcase",
+  "active_ball_capacity": 15,
+  "pilot_ball_count": 20,
+  "feed_interval_s": 4.2,
+  "belt_speed_command_m_s": 0.02,
+  "inlet_xyz": [
+    -2.02,
+    -0.2,
+    0.145
+  ],
+  "belt_extent_x_m": [
+    -2.2,
+    5.0
+  ],
+  "arm_controller": "unchanged shared-line controller",
+  "manager": "unchanged reach-window asynchronous dispatcher",
+  "seed": 42733015,
+  "no_new_training": true,
+  "feed_mode": "paced batch arrivals",
+  "scheduled_arrivals_s": [
+    0.0,
+    4.2,
+    8.4,
+    12.6,
+    20.0,
+    24.2,
+    28.4,
+    32.6,
+    60.0,
+    64.2,
+    103.0,
+    107.2,
+    160.0,
+    167.0,
+    171.2,
+    175.4,
+    198.0,
+    202.2,
+    206.4,
+    210.6
+  ],
+  "feed_interval_interpretation": "minimum scheduled spacing; actual arrivals follow scheduled_arrivals_s",
+  "physical_scene": "results/showcase33/cap_15/4arms_20_seed42733015/shared_conveyor.xml",
+  "styled_scene": "results/showcase33/cap_15/4arms_20_seed42733015/shared_conveyor_portfolio.xml",
+  "compiled_ball_pool_size": 15,
+  "bounded_lifecycle_capacity": 15,
+  "source_initialization_only": true,
+  "body_recycle_after_verified_discharge_only": true
+}

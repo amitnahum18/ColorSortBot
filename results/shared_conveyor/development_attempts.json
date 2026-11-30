@@ -1,0 +1,50 @@
+[
+  {
+    "path": "results\\shared_conveyor\\2arms_10_seed42732001\\failure.json",
+    "sim_s": 9.401000000000229,
+    "sorted": 0,
+    "error": "final SORTED verification failed before outfeed: shared_00000"
+  },
+  {
+    "path": "results\\shared_conveyor\\2arms_10_seed42732002\\failure.json",
+    "sim_s": 45.00499999998581,
+    "sorted": 2,
+    "error": "final SORTED verification failed before outfeed: shared_00004"
+  },
+  {
+    "path": "results\\shared_conveyor\\2arms_10_seed42732002\\failure_before_pool_mapping.json",
+    "sim_s": 12.57599999999847,
+    "sorted": 0,
+    "error": "\"Invalid name 'ball_geom_000'. Valid names: ['arm_b_target_box_floor', 'arm_b_target_box_green_floor', 'arm_b_target_box_green_wall_xn', 'arm_b_target_box_green_wall_xp', 'arm_b_target_box_green_wall_yn', 'arm_b_target_box_green_wall_yp', '"
+  },
+  {
+    "path": "results\\shared_conveyor\\4arms_10_seed42732011\\failure.json",
+    "sim_s": 55.640999999961025,
+    "sorted": 1,
+    "error": "final SORTED verification failed before outfeed: shared_00004"
+  },
+  {
+    "path": "results\\shared_conveyor\\4arms_10_seed42732012\\failure.json",
+    "sim_s": 86.1090000000471,
+    "sorted": 3,
+    "error": "DISCHARGED verification timed out after pair run: {'shared_00008': {'q': 1.2001562604134457, 'position': [1.6672107015742605, -1.5270590601562866, -0.6980145909017536], 'check': {'verified': False, 'outside_bin': False, 'on_outfeed': False,"
+  },
+  {
+    "path": "results\\shared_conveyor\\4arms_10_seed42732013\\failure.json",
+    "sim_s": 9.52600000000016,
+    "sorted": 0,
+    "error": "final SORTED verification failed before outfeed: shared_00000"
+  },
+  {
+    "path": "results\\shared_conveyor\\4arms_10_seed42732015\\failure.json",
+    "sim_s": 45.20499999998535,
+    "sorted": 1,
+    "error": "'arm_b'"
+  },
+  {
+    "path": "results\\shared_conveyor\\4arms_10_seed42732016\\failure.json",
+    "sim_s": 68.25499999996185,
+    "sorted": 1,
+    "error": "final SORTED verification failed before outfeed: shared_00001"
+  }
+]

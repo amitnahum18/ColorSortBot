@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.rendering.mp4
+docs/archive/*.zip
+results/final/demo_run/
+node_modules/
+
+# Local research archive and release verification scratch space
+local_archive/
+.release_work/
+MUJOCO_LOG.TXT
+*.tmp
+# Newly generated runs are local; verified release evidence remains versioned.
+results/shared_conveyor/*/
+!results/shared_conveyor/4arms_30_seed42732031/
+results/final/demo_run/

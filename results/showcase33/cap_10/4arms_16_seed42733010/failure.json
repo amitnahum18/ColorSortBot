@@ -1,0 +1,109 @@
+{
+  "error": "duplicate ticket or active pool capacity reached",
+  "sim_s": 36.00400000000679,
+  "sorted": 0,
+  "safety": {
+    "time_s": 36.00400000000679,
+    "contacts": [
+      {
+        "geom1": "ground",
+        "geom2": "ball_pool_geom_009",
+        "dist_m": -1.7481912370921615e-05
+      },
+      {
+        "geom1": "ball_pool_geom_001",
+        "geom2": "conveyor_surface",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_002",
+        "geom2": "conveyor_surface",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_003",
+        "geom2": "conveyor_surface",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_000",
+        "geom2": "conveyor_surface_1",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_004",
+        "geom2": "conveyor_surface_29",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_005",
+        "geom2": "conveyor_surface_29",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_006",
+        "geom2": "conveyor_surface_28",
+        "dist_m": -1.7591091972662953e-05
+      },
+      {
+        "geom1": "ball_pool_geom_007",
+        "geom2": "conveyor_surface_28",
+        "dist_m": -1.7591091972732342e-05
+      }
+    ],
+    "arms": {
+      "arm_a": {
+        "max_reference_speed_rad_s": 0.0,
+        "max_reference_acceleration_rad_s2": 0.0,
+        "max_measured_speed_rad_s": 1.7395544577168048e-15,
+        "max_measured_acceleration_20ms_rad_s2": 7.273626849303069e-15,
+        "filter_interventions": 0,
+        "violation": null,
+        "grip_xyz": [
+          0.41626673515807555,
+          -1.7302758981044293e-22,
+          0.5558620019604699
+        ]
+      },
+      "arm_b": {
+        "max_reference_speed_rad_s": 0.0,
+        "max_reference_acceleration_rad_s2": 0.0,
+        "max_measured_speed_rad_s": 1.725557158699712e-15,
+        "max_measured_acceleration_20ms_rad_s2": 8.165479078348529e-15,
+        "filter_interventions": 0,
+        "violation": null,
+        "grip_xyz": [
+          0.5637332648419243,
+          0.34,
+          0.5558620019604699
+        ]
+      },
+      "arm_c": {
+        "max_reference_speed_rad_s": 0.0,
+        "max_reference_acceleration_rad_s2": 0.0,
+        "max_measured_speed_rad_s": 1.728655411512944e-15,
+        "max_measured_acceleration_20ms_rad_s2": 7.537978524978244e-15,
+        "filter_interventions": 0,
+        "violation": null,
+        "grip_xyz": [
+          2.216266735158076,
+          2.41447393431808e-22,
+          0.5558620019604699
+        ]
+      },
+      "arm_d": {
+        "max_reference_speed_rad_s": 0.0,
+        "max_reference_acceleration_rad_s2": 0.0,
+        "max_measured_speed_rad_s": 1.7520100759297746e-15,
+        "max_measured_acceleration_20ms_rad_s2": 1.2821835160499643e-14,
+        "filter_interventions": 0,
+        "violation": null,
+        "grip_xyz": [
+          4.016266735158076,
+          -5.261278352135145e-22,
+          0.5558620019604699
+        ]
+      }
+    }
+  }
+}

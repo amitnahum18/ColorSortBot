@@ -1,0 +1,20 @@
+{
+  "name": "High-Load Showcase",
+  "active_ball_capacity": 10,
+  "pilot_ball_count": 16,
+  "feed_interval_s": 4.5,
+  "belt_speed_command_m_s": 0.02,
+  "inlet_xyz": [
+    -0.82,
+    -0.2,
+    0.145
+  ],
+  "belt_extent_x_m": [
+    -1.0,
+    5.0
+  ],
+  "arm_controller": "unchanged shared-line controller",
+  "manager": "unchanged reach-window asynchronous dispatcher",
+  "seed": 42733010,
+  "no_new_training": true
+}

@@ -1,0 +1,4 @@
+configuration,requested,sorted,missed,sim_time_s,throughput_balls_sim_min,body_reuses,peak_concurrent_tasks,safety_events,resets
+Two-arm development pilot,10,10,0,122.1290000002191,4.912838064660511,2,2,0,0
+Four-arm asynchronous pilot,10,10,0,259.45700000077653,2.3125219207737864,2,2,0,0
+Four-arm shared-line acceptance,30,30,0,497.5189999951471,3.617952279244727,22,3,0,0

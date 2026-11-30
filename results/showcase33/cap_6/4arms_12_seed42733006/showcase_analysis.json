@@ -1,0 +1,68 @@
+{
+  "requested": 12,
+  "fed": 12,
+  "sorted": 12,
+  "discharged": 12,
+  "missed": 0,
+  "success": true,
+  "sim_time_s": 432.0529999966952,
+  "throughput_balls_min": 1.6664622164537854,
+  "pool_size": 6,
+  "pool_reuses": 6,
+  "peak_parallel_arms": 2,
+  "safety_events": 0,
+  "resets": 0,
+  "body_count": 105,
+  "wall_s": 572.149648999999,
+  "single_inlet": [
+    -0.82,
+    -0.2,
+    0.145
+  ],
+  "belt_speed": 0.02,
+  "feed_interval_s": 5.0,
+  "belt_wraps": 41,
+  "config": {
+    "name": "High-Load Showcase",
+    "active_ball_capacity": 6,
+    "pilot_ball_count": 12,
+    "feed_interval_s": 5.0,
+    "belt_speed_command_m_s": 0.02,
+    "inlet_xyz": [
+      -0.82,
+      -0.2,
+      0.145
+    ],
+    "belt_extent_x_m": [
+      -1.0,
+      5.0
+    ],
+    "arm_controller": "unchanged shared-line controller",
+    "manager": "unchanged reach-window asynchronous dispatcher",
+    "seed": 42733006,
+    "no_new_training": true
+  },
+  "observed_active_balls_peak": 6,
+  "observed_on_belt_peak": 6,
+  "measured_moving_balls_on_belt_peak": 6,
+  "measured_moving_arms_peak": 2,
+  "sorting_task_concurrency_peak": 2,
+  "four_arms_in_sorting_tasks_s": 0.0,
+  "four_arms_moving_s": 0.0,
+  "two_or_more_moving_s": 8.435000000040276,
+  "best_hook_sim_s": 165.53400000042635,
+  "minimum_moving_arms_in_best_3s": 1,
+  "hook_minimum_active_sorting_tasks": 2,
+  "hook_minimum_balls_on_belt": 4,
+  "per_arm_sorted": {
+    "arm_a": 3,
+    "arm_b": 3,
+    "arm_c": 3,
+    "arm_d": 3
+  },
+  "reuse_audit": {
+    "passed": true,
+    "verified_reuses": 6,
+    "unique_physical_bodies": 6
+  }
+}

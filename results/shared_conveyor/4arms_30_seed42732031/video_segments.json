@@ -1,0 +1,11 @@
+{
+  "segments_sim_start_s": [
+    44.2669999999852,
+    220.76700000069485
+  ],
+  "segment_duration_s": 7.5,
+  "final_film_interval_s": [
+    15,
+    30
+  ]
+}

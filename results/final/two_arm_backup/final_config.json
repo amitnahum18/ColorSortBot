@@ -1,0 +1,19 @@
+{
+  "active_physical_arms": [
+    "arm_a",
+    "arm_b"
+  ],
+  "arm_manager_max_n": 8,
+  "physical_pool_size": 8,
+  "source_interval_s": 0.75,
+  "source_max_pending": 64,
+  "drain_trigger": "sorted-verified, phase>=4 placement confirmed; existing robot-contact guard active",
+  "drain_gate_angle_rad": 1.2,
+  "drain_settle_speed_m_s": 0.025,
+  "reuse_only_after": "DISCHARGED, outside target bin, on outfeed lane, settled",
+  "cpu_only": true,
+  "ppo_training": false,
+  "grasp_physics_changed": false,
+  "global_reset_allowed": false,
+  "max_concurrent_tickets": 2
+}

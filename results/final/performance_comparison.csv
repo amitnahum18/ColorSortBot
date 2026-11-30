@@ -1,0 +1,8 @@
+configuration,balls,sorted,discharged,throughput,reuses,safety_events,resets
+2arms_earliest_available,10,10,10,13.625525150452198,2,0,0
+2arms_existing,10,10,10,13.625525150452198,2,0,0
+2arms_minimum_completion,10,10,10,13.874115525138508,2,0,0
+3arms_existing,10,10,10,15.104979608278242,2,0,0
+3arms_existing,30,30,30,19.02587519024112,22,0,0
+4arms_existing,10,10,10,19.58288455888628,2,0,0
+4arms_existing,30,30,30,22.52195890993224,22,0,0

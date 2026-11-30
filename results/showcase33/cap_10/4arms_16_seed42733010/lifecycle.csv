@@ -1,0 +1,9 @@
+time_s,ticket_id,status,details
+0.001,shared_00000,AVAILABLE,"{""time_s"": 0.001, ""ticket_id"": ""shared_00000"", ""slot"": 0, ""status"": ""AVAILABLE""}"
+4.501999999999838,shared_00001,AVAILABLE,"{""time_s"": 4.501999999999838, ""ticket_id"": ""shared_00001"", ""slot"": 1, ""status"": ""AVAILABLE""}"
+9.00200000000045,shared_00002,AVAILABLE,"{""time_s"": 9.00200000000045, ""ticket_id"": ""shared_00002"", ""slot"": 2, ""status"": ""AVAILABLE""}"
+13.502999999997956,shared_00003,AVAILABLE,"{""time_s"": 13.502999999997956, ""ticket_id"": ""shared_00003"", ""slot"": 3, ""status"": ""AVAILABLE""}"
+18.00299999999902,shared_00004,AVAILABLE,"{""time_s"": 18.00299999999902, ""ticket_id"": ""shared_00004"", ""slot"": 4, ""status"": ""AVAILABLE""}"
+22.50300000000452,shared_00005,AVAILABLE,"{""time_s"": 22.50300000000452, ""ticket_id"": ""shared_00005"", ""slot"": 5, ""status"": ""AVAILABLE""}"
+27.00300000001002,shared_00006,AVAILABLE,"{""time_s"": 27.00300000001002, ""ticket_id"": ""shared_00006"", ""slot"": 6, ""status"": ""AVAILABLE""}"
+31.50300000001552,shared_00007,AVAILABLE,"{""time_s"": 31.50300000001552, ""ticket_id"": ""shared_00007"", ""slot"": 7, ""status"": ""AVAILABLE""}"

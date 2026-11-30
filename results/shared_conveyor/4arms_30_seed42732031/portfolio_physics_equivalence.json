@@ -1,0 +1,14 @@
+{
+  "geom_type": true,
+  "geom_size": true,
+  "geom_pos": true,
+  "geom_quat": true,
+  "geom_contype": true,
+  "geom_conaffinity": true,
+  "geom_friction": true,
+  "geom_solref": true,
+  "geom_solimp": true,
+  "body_mass": true,
+  "body_inertia": true,
+  "passed": true
+}

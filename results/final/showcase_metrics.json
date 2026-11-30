@@ -1,0 +1,497 @@
+{
+  "task": "4F.33",
+  "physical_pilot_attempts": 3,
+  "selected_capacity": 15,
+  "selected": {
+    "requested": 20,
+    "fed": 20,
+    "sorted": 20,
+    "discharged": 20,
+    "missed": 0,
+    "success": true,
+    "sim_time_s": 528.187999994422,
+    "throughput_balls_min": 2.2719183321330148,
+    "pool_size": 15,
+    "pool_reuses": 5,
+    "peak_parallel_arms": 4,
+    "safety_events": 0,
+    "resets": 0,
+    "body_count": 120,
+    "wall_s": 684.9213182000094,
+    "single_inlet": [
+      -2.02,
+      -0.2,
+      0.145
+    ],
+    "belt_speed": 0.02,
+    "feed_interval_s": null,
+    "belt_wraps": 50,
+    "config": {
+      "name": "High-Load Showcase",
+      "active_ball_capacity": 15,
+      "pilot_ball_count": 20,
+      "feed_interval_s": 4.2,
+      "belt_speed_command_m_s": 0.02,
+      "inlet_xyz": [
+        -2.02,
+        -0.2,
+        0.145
+      ],
+      "belt_extent_x_m": [
+        -2.2,
+        5.0
+      ],
+      "arm_controller": "unchanged shared-line controller",
+      "manager": "unchanged reach-window asynchronous dispatcher",
+      "seed": 42733015,
+      "no_new_training": true,
+      "feed_mode": "paced batch arrivals",
+      "scheduled_arrivals_s": [
+        0.0,
+        4.2,
+        8.4,
+        12.6,
+        20.0,
+        24.2,
+        28.4,
+        32.6,
+        60.0,
+        64.2,
+        103.0,
+        107.2,
+        160.0,
+        167.0,
+        171.2,
+        175.4,
+        198.0,
+        202.2,
+        206.4,
+        210.6
+      ],
+      "feed_interval_interpretation": "minimum scheduled spacing; actual arrivals follow scheduled_arrivals_s"
+    },
+    "observed_active_balls_peak": 15,
+    "observed_on_belt_peak": 15,
+    "measured_moving_balls_on_belt_peak": 15,
+    "measured_moving_arms_peak": 4,
+    "sorting_task_concurrency_peak": 4,
+    "four_arms_in_sorting_tasks_s": 4.332999999897538,
+    "four_arms_moving_s": 3.3659999999204047,
+    "two_or_more_moving_s": 12.899999999771694,
+    "best_hook_sim_s": 321.7339999993039,
+    "minimum_moving_arms_in_best_3s": 3,
+    "hook_minimum_active_sorting_tasks": 4,
+    "hook_minimum_balls_on_belt": 7,
+    "observed_feed_times_s": [
+      0.001,
+      4.200999999999738,
+      8.400000000000784,
+      12.600999999998455,
+      20.00000000000146,
+      24.200000000006593,
+      28.400000000011726,
+      32.600000000014724,
+      60.000999999950864,
+      64.2009999999425,
+      103.00000000012776,
+      107.20000000014781,
+      160.00000000039992,
+      167.00000000043335,
+      171.2000000004534,
+      175.40000000047345,
+      198.00000000058137,
+      202.20000000060142,
+      206.40000000062147,
+      210.60000000064153
+    ],
+    "minimum_scheduled_feed_spacing_s": 4.2,
+    "per_arm_sorted": {
+      "arm_a": 5,
+      "arm_b": 5,
+      "arm_c": 5,
+      "arm_d": 5
+    },
+    "reuse_audit": {
+      "passed": true,
+      "verified_reuses": 5,
+      "unique_physical_bodies": 15
+    },
+    "completed": true,
+    "folder": "results/showcase33/cap_15/4arms_20_seed42733015"
+  },
+  "pilots": [
+    {
+      "requested": 12,
+      "fed": 12,
+      "sorted": 12,
+      "discharged": 12,
+      "missed": 0,
+      "success": true,
+      "sim_time_s": 432.0529999966952,
+      "throughput_balls_min": 1.6664622164537854,
+      "pool_size": 6,
+      "pool_reuses": 6,
+      "peak_parallel_arms": 2,
+      "safety_events": 0,
+      "resets": 0,
+      "body_count": 105,
+      "wall_s": 572.149648999999,
+      "single_inlet": [
+        -0.82,
+        -0.2,
+        0.145
+      ],
+      "belt_speed": 0.02,
+      "feed_interval_s": 5.0,
+      "belt_wraps": 41,
+      "config": {
+        "name": "High-Load Showcase",
+        "active_ball_capacity": 6,
+        "pilot_ball_count": 12,
+        "feed_interval_s": 5.0,
+        "belt_speed_command_m_s": 0.02,
+        "inlet_xyz": [
+          -0.82,
+          -0.2,
+          0.145
+        ],
+        "belt_extent_x_m": [
+          -1.0,
+          5.0
+        ],
+        "arm_controller": "unchanged shared-line controller",
+        "manager": "unchanged reach-window asynchronous dispatcher",
+        "seed": 42733006,
+        "no_new_training": true
+      },
+      "observed_active_balls_peak": 6,
+      "observed_on_belt_peak": 6,
+      "measured_moving_balls_on_belt_peak": 6,
+      "measured_moving_arms_peak": 2,
+      "sorting_task_concurrency_peak": 2,
+      "four_arms_in_sorting_tasks_s": 0.0,
+      "four_arms_moving_s": 0.0,
+      "two_or_more_moving_s": 8.435000000040276,
+      "best_hook_sim_s": 165.53400000042635,
+      "minimum_moving_arms_in_best_3s": 1,
+      "hook_minimum_active_sorting_tasks": 2,
+      "hook_minimum_balls_on_belt": 4,
+      "per_arm_sorted": {
+        "arm_a": 3,
+        "arm_b": 3,
+        "arm_c": 3,
+        "arm_d": 3
+      },
+      "reuse_audit": {
+        "passed": true,
+        "verified_reuses": 6,
+        "unique_physical_bodies": 6
+      },
+      "completed": true,
+      "folder": "results/showcase33/cap_6/4arms_12_seed42733006"
+    },
+    {
+      "completed": false,
+      "error": "duplicate ticket or active pool capacity reached",
+      "config": {
+        "name": "High-Load Showcase",
+        "active_ball_capacity": 10,
+        "pilot_ball_count": 16,
+        "feed_interval_s": 4.5,
+        "belt_speed_command_m_s": 0.02,
+        "inlet_xyz": [
+          -0.82,
+          -0.2,
+          0.145
+        ],
+        "belt_extent_x_m": [
+          -1.0,
+          5.0
+        ],
+        "arm_controller": "unchanged shared-line controller",
+        "manager": "unchanged reach-window asynchronous dispatcher",
+        "seed": 42733010,
+        "no_new_training": true
+      },
+      "sorted": 0,
+      "sim_time_s": 36.00400000000679,
+      "physical_safety_violations": [],
+      "failure_details": {
+        "error": "duplicate ticket or active pool capacity reached",
+        "sim_s": 36.00400000000679,
+        "sorted": 0,
+        "safety": {
+          "time_s": 36.00400000000679,
+          "contacts": [
+            {
+              "geom1": "ground",
+              "geom2": "ball_pool_geom_009",
+              "dist_m": -1.7481912370921615e-05
+            },
+            {
+              "geom1": "ball_pool_geom_001",
+              "geom2": "conveyor_surface",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_002",
+              "geom2": "conveyor_surface",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_003",
+              "geom2": "conveyor_surface",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_000",
+              "geom2": "conveyor_surface_1",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_004",
+              "geom2": "conveyor_surface_29",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_005",
+              "geom2": "conveyor_surface_29",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_006",
+              "geom2": "conveyor_surface_28",
+              "dist_m": -1.7591091972662953e-05
+            },
+            {
+              "geom1": "ball_pool_geom_007",
+              "geom2": "conveyor_surface_28",
+              "dist_m": -1.7591091972732342e-05
+            }
+          ],
+          "arms": {
+            "arm_a": {
+              "max_reference_speed_rad_s": 0.0,
+              "max_reference_acceleration_rad_s2": 0.0,
+              "max_measured_speed_rad_s": 1.7395544577168048e-15,
+              "max_measured_acceleration_20ms_rad_s2": 7.273626849303069e-15,
+              "filter_interventions": 0,
+              "violation": null,
+              "grip_xyz": [
+                0.41626673515807555,
+                -1.7302758981044293e-22,
+                0.5558620019604699
+              ]
+            },
+            "arm_b": {
+              "max_reference_speed_rad_s": 0.0,
+              "max_reference_acceleration_rad_s2": 0.0,
+              "max_measured_speed_rad_s": 1.725557158699712e-15,
+              "max_measured_acceleration_20ms_rad_s2": 8.165479078348529e-15,
+              "filter_interventions": 0,
+              "violation": null,
+              "grip_xyz": [
+                0.5637332648419243,
+                0.34,
+                0.5558620019604699
+              ]
+            },
+            "arm_c": {
+              "max_reference_speed_rad_s": 0.0,
+              "max_reference_acceleration_rad_s2": 0.0,
+              "max_measured_speed_rad_s": 1.728655411512944e-15,
+              "max_measured_acceleration_20ms_rad_s2": 7.537978524978244e-15,
+              "filter_interventions": 0,
+              "violation": null,
+              "grip_xyz": [
+                2.216266735158076,
+                2.41447393431808e-22,
+                0.5558620019604699
+              ]
+            },
+            "arm_d": {
+              "max_reference_speed_rad_s": 0.0,
+              "max_reference_acceleration_rad_s2": 0.0,
+              "max_measured_speed_rad_s": 1.7520100759297746e-15,
+              "max_measured_acceleration_20ms_rad_s2": 1.2821835160499643e-14,
+              "filter_interventions": 0,
+              "violation": null,
+              "grip_xyz": [
+                4.016266735158076,
+                -5.261278352135145e-22,
+                0.5558620019604699
+              ]
+            }
+          }
+        }
+      },
+      "folder": "results/showcase33/cap_10/4arms_16_seed42733010"
+    },
+    {
+      "requested": 20,
+      "fed": 20,
+      "sorted": 20,
+      "discharged": 20,
+      "missed": 0,
+      "success": true,
+      "sim_time_s": 528.187999994422,
+      "throughput_balls_min": 2.2719183321330148,
+      "pool_size": 15,
+      "pool_reuses": 5,
+      "peak_parallel_arms": 4,
+      "safety_events": 0,
+      "resets": 0,
+      "body_count": 120,
+      "wall_s": 684.9213182000094,
+      "single_inlet": [
+        -2.02,
+        -0.2,
+        0.145
+      ],
+      "belt_speed": 0.02,
+      "feed_interval_s": null,
+      "belt_wraps": 50,
+      "config": {
+        "name": "High-Load Showcase",
+        "active_ball_capacity": 15,
+        "pilot_ball_count": 20,
+        "feed_interval_s": 4.2,
+        "belt_speed_command_m_s": 0.02,
+        "inlet_xyz": [
+          -2.02,
+          -0.2,
+          0.145
+        ],
+        "belt_extent_x_m": [
+          -2.2,
+          5.0
+        ],
+        "arm_controller": "unchanged shared-line controller",
+        "manager": "unchanged reach-window asynchronous dispatcher",
+        "seed": 42733015,
+        "no_new_training": true,
+        "feed_mode": "paced batch arrivals",
+        "scheduled_arrivals_s": [
+          0.0,
+          4.2,
+          8.4,
+          12.6,
+          20.0,
+          24.2,
+          28.4,
+          32.6,
+          60.0,
+          64.2,
+          103.0,
+          107.2,
+          160.0,
+          167.0,
+          171.2,
+          175.4,
+          198.0,
+          202.2,
+          206.4,
+          210.6
+        ],
+        "feed_interval_interpretation": "minimum scheduled spacing; actual arrivals follow scheduled_arrivals_s"
+      },
+      "observed_active_balls_peak": 15,
+      "observed_on_belt_peak": 15,
+      "measured_moving_balls_on_belt_peak": 15,
+      "measured_moving_arms_peak": 4,
+      "sorting_task_concurrency_peak": 4,
+      "four_arms_in_sorting_tasks_s": 4.332999999897538,
+      "four_arms_moving_s": 3.3659999999204047,
+      "two_or_more_moving_s": 12.899999999771694,
+      "best_hook_sim_s": 321.7339999993039,
+      "minimum_moving_arms_in_best_3s": 3,
+      "hook_minimum_active_sorting_tasks": 4,
+      "hook_minimum_balls_on_belt": 7,
+      "observed_feed_times_s": [
+        0.001,
+        4.200999999999738,
+        8.400000000000784,
+        12.600999999998455,
+        20.00000000000146,
+        24.200000000006593,
+        28.400000000011726,
+        32.600000000014724,
+        60.000999999950864,
+        64.2009999999425,
+        103.00000000012776,
+        107.20000000014781,
+        160.00000000039992,
+        167.00000000043335,
+        171.2000000004534,
+        175.40000000047345,
+        198.00000000058137,
+        202.20000000060142,
+        206.40000000062147,
+        210.60000000064153
+      ],
+      "minimum_scheduled_feed_spacing_s": 4.2,
+      "per_arm_sorted": {
+        "arm_a": 5,
+        "arm_b": 5,
+        "arm_c": 5,
+        "arm_d": 5
+      },
+      "reuse_audit": {
+        "passed": true,
+        "verified_reuses": 5,
+        "unique_physical_bodies": 15
+      },
+      "completed": true,
+      "folder": "results/showcase33/cap_15/4arms_20_seed42733015"
+    }
+  ],
+  "video": {
+    "frames": 900,
+    "fps": 30.0,
+    "size": [
+      1920,
+      1080
+    ],
+    "duration_s": 30.0,
+    "codec": "h264"
+  },
+  "video_path": "videos/ColorSortBot_Evolution_30s.mp4",
+  "hero_path": "assets/final_high_load_hero.png",
+  "prior_video_backup": "results/showcase33/cap_15/4arms_20_seed42733015/evolution_before_showcase33.mp4",
+  "training_runs": 0,
+  "new_robot_motion_or_grasp_optimization": false,
+  "physics_playback_rate": 1.0,
+  "limitations": [
+    "Only three small pilots; the capacity-10 attempt stopped at an eight-ticket software capacity guard before any pick.",
+    "Showcase feeding is finite and paced in batches, with supply gaps explicitly recorded; not a sustained industrial throughput test.",
+    "Throughput includes upstream line filling, transport, input gaps, sorting and final discharge. Historical 22.52 and shared-line 3.62 values are separate results.",
+    "A busy sorting task can include a placement hold; measured joint-motion concurrency is reported separately."
+  ],
+  "visual_qa": {
+    "passed": true,
+    "reviewed_film_times_s": [
+      0,
+      1.5,
+      4,
+      7,
+      10,
+      13,
+      16,
+      19.5,
+      22,
+      24.5,
+      26.5,
+      29
+    ],
+    "reviewed_camera_views": [
+      "hero",
+      "along",
+      "parallel",
+      "close"
+    ],
+    "first_frame_contains_physical_action": true,
+    "archival_debug_headers_removed": true
+  },
+  "video_sha256": "cbfd05c6fad41b33c011fa909e414d8df766f60c5029228a683fe4a1672227e6",
+  "prior_video_sha256": "96cd9aa22b0ac7ed2b7d3fec58a45586da9d2959f9023ebda487e8af2ae29ad1"
+}

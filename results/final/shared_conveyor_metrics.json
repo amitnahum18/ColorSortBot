@@ -1,0 +1,59 @@
+{
+  "requested": 30,
+  "fed": 30,
+  "sorted": 30,
+  "discharged": 30,
+  "missed": 0,
+  "success": true,
+  "sim_time_s": 497.5189999951471,
+  "throughput_balls_min": 3.617952279244727,
+  "pool_size": 8,
+  "pool_reuses": 22,
+  "peak_parallel_arms": 3,
+  "safety_events": 0,
+  "resets": 0,
+  "body_count": 102,
+  "wall_s": 597.3396847000113,
+  "single_inlet": [
+    0.18,
+    -0.2,
+    0.145
+  ],
+  "belt_speed": 0.02,
+  "feed_interval_s": 8.0,
+  "belt_wraps": 47,
+  "physical_arms": 4,
+  "shared_conveyor_count": 1,
+  "inlet_count": 1,
+  "robot_mass_inertia_joint_range_and_ball_mass_invariance": true,
+  "measured_motion_concurrency": {
+    "peak": 3,
+    "two_or_more_arms_moving_s": 32.0639999997635
+  },
+  "per_arm_sorted": {
+    "arm_a": 8,
+    "arm_b": 8,
+    "arm_c": 7,
+    "arm_d": 7
+  },
+  "reuse_audit": {
+    "passed": true,
+    "verified_reuses": 22,
+    "unique_physical_bodies": 8
+  },
+  "physical_transport_distance_m": {
+    "min": 0.15500178617315324,
+    "max": 3.792977582979101
+  },
+  "inlet_geometry_actual": [
+    0.18,
+    -0.2,
+    0.145
+  ],
+  "limitations": [
+    "One acceptance seed; not industrial validation",
+    "Conservative 0.02 m/s belt and 8 s source interval; reported throughput includes full travel and startup",
+    "Transport is a contact-driven periodic rigid-slat approximation, not a deformable belt model",
+    "Terminal tray is present but not exercised in the zero-miss acceptance run"
+  ]
+}

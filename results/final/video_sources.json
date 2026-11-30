@@ -1,0 +1,44 @@
+[
+  {
+    "start_s": 3,
+    "end_s": 7,
+    "source": "results/task3/3b8/fullcycle_demo_6consecutive.mp4",
+    "label": "Stage 1 \u2014 Learning to Grasp",
+    "playback": "source frame rate; excerpt"
+  },
+  {
+    "start_s": 7,
+    "end_s": 11,
+    "source": "results/task3/4c/color_sorting_demo.mp4",
+    "label": "Stage 2 \u2014 Autonomous Sorting",
+    "playback": "source frame rate; excerpt"
+  },
+  {
+    "start_s": 11,
+    "end_s": 15,
+    "source": "results/task3/4f25/4f25d/videos/baseline_vs_optimized_paired.mp4",
+    "label": "Stage 3 \u2014 Motion Optimization",
+    "playback": "source frame rate; excerpt"
+  },
+  {
+    "start_s": 15,
+    "end_s": 19,
+    "source": "results/task3/4f26/26a4/videos/parallel_mixed.mp4",
+    "label": "Stage 4 \u2014 Multi-Arm Coordination",
+    "playback": "source frame rate; excerpt"
+  },
+  {
+    "start_s": 19,
+    "end_s": 23,
+    "source": "results\\task3\\4f27\\4f27c\\videos\\continuous_sort_and_recycle.mp4",
+    "label": "Stage 5 \u2014 Continuous Operation",
+    "playback": "source frame rate; excerpt"
+  },
+  {
+    "start_s": 23,
+    "end_s": 30,
+    "source": "results\\final_multi\\4arms_existing\\final_excerpt.mp4",
+    "label": "Final Result \u2014 4 Physical Arms",
+    "playback": "source frame rate; excerpt"
+  }
+]

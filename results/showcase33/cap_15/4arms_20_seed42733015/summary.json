@@ -1,0 +1,25 @@
+{
+  "requested": 20,
+  "fed": 20,
+  "sorted": 20,
+  "discharged": 20,
+  "missed": 0,
+  "success": true,
+  "sim_time_s": 528.187999994422,
+  "throughput_balls_min": 2.2719183321330148,
+  "pool_size": 15,
+  "pool_reuses": 5,
+  "peak_parallel_arms": 4,
+  "safety_events": 0,
+  "resets": 0,
+  "body_count": 120,
+  "wall_s": 684.9213182000094,
+  "single_inlet": [
+    -2.02,
+    -0.2,
+    0.145
+  ],
+  "belt_speed": 0.02,
+  "feed_interval_s": 4.2,
+  "belt_wraps": 50
+}

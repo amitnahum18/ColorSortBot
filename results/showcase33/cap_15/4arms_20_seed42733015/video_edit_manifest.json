@@ -1,0 +1,63 @@
+{
+  "hook_sim_s": [
+    321.7339999993039,
+    324.7339999993039
+  ],
+  "dense_feed_sim_s": [
+    208.8,
+    211.8
+  ],
+  "final_action_sim_s": [
+    318.7339999993039,
+    327.7339999993039
+  ],
+  "simulation_playback_rate": 1.0,
+  "archival_clips": [
+    [
+      3,
+      6,
+      "results/task3/3b8/fullcycle_demo_6consecutive.mp4",
+      2.0,
+      "Where It Started",
+      "First grasp and transfer experiments"
+    ],
+    [
+      6,
+      9,
+      "results/task3/4c/color_sorting_demo.mp4",
+      3.0,
+      "Learning to Grasp",
+      "Contact-based control and color sorting"
+    ],
+    [
+      9,
+      12,
+      "results/task3/4f25/4f25d/videos/baseline_vs_optimized_paired.mp4",
+      2.0,
+      "Motion Optimization",
+      "Validated motion paths and cycle time"
+    ],
+    [
+      12,
+      15,
+      "results/task3/4f26/26a4/videos/parallel_mixed.mp4",
+      2.0,
+      "Multi-Arm Coordination",
+      "Two physical arms, shared task ownership"
+    ],
+    [
+      15,
+      18,
+      "results/final_multi/4arms_existing/final_excerpt.mp4",
+      1.0,
+      "Scaling Up",
+      "Physical expansion to four arms"
+    ]
+  ],
+  "camera_views": [
+    "hero",
+    "along",
+    "parallel",
+    "close"
+  ]
+}
